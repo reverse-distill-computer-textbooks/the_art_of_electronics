@@ -1,0 +1,162 @@
+[
+  {
+    "file": "chapters/reading-plan.md",
+    "title": "Reading Plan",
+    "part": "Start here"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "01 · Foundations",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · Bipolar Transistors",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · Field-Effect Transistors",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Operational Amplifiers",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · Precision Circuits",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Filters",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · Oscillators and Timers",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · Low-Noise Techniques",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · Voltage Regulation and Power Conversion",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10 · Digital Logic",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11 · Programmable Logic Devices",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "12 · Logic Interfacing",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/13.md",
+    "title": "13 · Digital Meets Analog",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/14.md",
+    "title": "14 · Computers, Controllers, and Data Links",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/15.md",
+    "title": "15 · Microcontrollers",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/appendix-a.md",
+    "title": "Appendix A · Math Review",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-b.md",
+    "title": "Appendix B · How to Draw Schematic Diagrams",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-c.md",
+    "title": "Appendix C · Resistor Types",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-d.md",
+    "title": "Appendix D · Thévenin’s Theorem",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-e.md",
+    "title": "Appendix E · LC Butterworth Filters",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-f.md",
+    "title": "Appendix F · Load Lines",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-g.md",
+    "title": "Appendix G · The Curve Tracer",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-h.md",
+    "title": "Appendix H · Transmission Lines and Impedance Matching",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-i.md",
+    "title": "Appendix I · Television: A Compact Tutorial",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-j.md",
+    "title": "Appendix J · SPICE Primer",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-k.md",
+    "title": "Appendix K · Sourcing Electronic Components",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-l.md",
+    "title": "Appendix L · Workbench Instruments and Tools",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-m.md",
+    "title": "Appendix M · Catalogs and Data References",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-n.md",
+    "title": "Appendix N · Further Reading and References",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-o.md",
+    "title": "Appendix O · The Oscilloscope",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-p.md",
+    "title": "Appendix P · Acronyms and Abbreviations",
+    "part": "Appendices"
+  }
+]

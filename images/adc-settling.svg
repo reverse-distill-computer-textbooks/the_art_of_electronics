@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" role="img" aria-labelledby="title desc">
+<title id="title">Multiplexer memory in a sample capacitor</title>
+<desc id="desc">Alternating zero and one volt ideal channel values are compared with a capacitor that closes three quarters of the voltage gap on each sample. Its sampled voltages alternate near 0.8 and 0.2 volts.</desc>
+<rect width="720" height="340" rx="12" fill="#f2f7fa"/>
+<g stroke="#a1b5c7" stroke-width="2" fill="none"><path d="M90 55V249H656"/><path d="M90 69H656 M90 234H656" stroke-dasharray="4 7"/></g>
+<g fill="#142535" font-family="system-ui,sans-serif">
+<text x="92" y="39" font-weight="600" font-size="20">Alternating channels, 25% retained each sample</text>
+<text x="27" y="75">1 V</text><text x="27" y="239">0 V</text>
+<text x="182" y="276">1</text><text x="306" y="276">2</text><text x="430" y="276">3</text><text x="554" y="276">4</text>
+<text x="607" y="276">sample</text><text x="122" y="309">Channel targets</text><text x="365" y="309">Sampled capacitor voltages</text>
+</g>
+<path d="M189 69H251V234H375V69H499V234H562" stroke="#77606f" stroke-width="3" stroke-dasharray="7 5" fill="none"/>
+<path d="M103 234L189 110.25 313 203.06 437 102.52 561 201.13" stroke="#076673" stroke-width="4" fill="none"/>
+<g fill="#076673"><circle cx="189" cy="110.25" r="7"/><circle cx="313" cy="203.06" r="7"/><circle cx="437" cy="102.52" r="7"/><circle cx="561" cy="201.13" r="7"/></g>
+<path d="M96 303h20" stroke="#77606f" stroke-width="3" stroke-dasharray="7 5"/><path d="M337 303h20" stroke="#076673" stroke-width="4"/>
+</svg>
